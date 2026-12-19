@@ -1,59 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
-    <loc>https://avnish.lawwheelsservices.co.in/fdi-calculator.html</loc>
-    <lastmod>2026-09-30</lastmod>
+  <url>
+    <loc>https://avnish.lawwheelsservices.co.in/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.00</priority>
+  </url>
+  <url>
+    <loc>https://avnish.lawwheelsservices.co.in/fdi-calculator</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
-</url>
-
-<url>
-    <loc>https://avnish.lawwheelsservices.co.in/service-corporate.html</loc>
-    <lastmod>2026-09-30</lastmod>
+  </url>
+  <url>
+    <loc>https://avnish.lawwheelsservices.co.in/service-corporate</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
-</url>
-<url>
-    <loc>https://avnish.lawwheelsservices.co.in/service-taxation.html</loc>
-    <lastmod>2026-09-30</lastmod>
+  </url>
+  <url>
+    <loc>https://avnish.lawwheelsservices.co.in/service-fema</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
-</url>
-<url>
-    <loc>https://avnish.lawwheelsservices.co.in/service-fema.html</loc>
-    <lastmod>2026-09-30</lastmod>
+  </url>
+  <url>
+    <loc>https://avnish.lawwheelsservices.co.in/service-taxation</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
-</url>
-<url>
-    <loc>https://avnish.lawwheelsservices.co.in/service-nclt.html</loc>
-    <lastmod>2026-09-30</lastmod>
+  </url>
+  <url>
+    <loc>https://avnish.lawwheelsservices.co.in/service-nclt</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
-</url>
-
-<url>
-    <loc>https://avnish.lawwheelsservices.co.in/heritage.html</loc>
-    <lastmod>2026-09-30</lastmod>
+  </url>
+  <url>
+    <loc>https://avnish.lawwheelsservices.co.in/contact</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://avnish.lawwheelsservices.co.in/leadership</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://avnish.lawwheelsservices.co.in/heritage</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
-</url>
-<url>
-    <loc>https://avnish.lawwheelsservices.co.in/leadership.html</loc>
-    <lastmod>2026-09-30</lastmod>
+  </url>
+  <url>
+    <loc>https://avnish.lawwheelsservices.co.in/links</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
-</url>
-<url>
-    <loc>https://avnish.lawwheelsservices.co.in/careers.html</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
-</url>
-<url>
-    <loc>https://avnish.lawwheelsservices.co.in/links.html</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.60</priority>
-</url>
+    <priority>0.65</priority>
+  </url>
 </urlset>

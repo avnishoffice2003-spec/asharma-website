@@ -1,5 +1,37 @@
+# Avnish S & Associates — Robots Policy
+# https://avnish.lawwheelsservices.co.in/
+
 User-agent: *
 Allow: /
 
-# Sitemap
+# Explicitly Allow AI & Answer Engine Crawlers (GEO / AEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemap & AI Discovery Reference
 Sitemap: https://avnish.lawwheelsservices.co.in/sitemap.xml
+# LLMs Context: https://avnish.lawwheelsservices.co.in/llms.txt
